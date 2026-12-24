@@ -3,7 +3,7 @@ import { useLocation, useNavigate } from "react-router-dom";
 import { createClient } from "../lib/client";
 import Footer from "../components/Footer";
 import Navbar from "../components/Navbar";
-import NavbarTwo from "../components/NavbarTwo";
+
 import SEO from "../components/SEO";
 
 const supabase = createClient();
@@ -54,6 +54,8 @@ function SiteVisit() {
         setLoadingUser(false);
         return;
       }
+
+      setEmailId(user.email || "");
 
       // Find previous site-visit submissions from this user
       const { data, error } = await supabase
@@ -164,9 +166,9 @@ function SiteVisit() {
   url="https://ak-developer.com/connect"
 />
   <Navbar/>
-  <NavbarTwo/>
-    <div className="min-h-screen bg-gray-50 flex items-center justify-center px-4 py-12">
-      <div className="w-full max-w-lg bg-white rounded-3xl shadow-xl border border-gray-100 p-6 sm:p-8">
+
+    <div className="visit-page px-4 py-12">
+      <div className="w-full max-w-lg bg-white rounded-3xl shadow-sm border border-gray-100 p-6 sm:p-8">
 
         {/* Heading */}
         <h1 className="text-3xl font-bold text-gray-900 mb-2">

@@ -1,33 +1,34 @@
-import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import { lazy, Suspense } from "react";
+import LoadingAnimation from "./components/LoadingAnimation";
+import { Route, Routes } from 'react-router-dom'
 import { Home } from './pages/Home'
-import  About  from './pages/About'
-import BlogPage from './pages/Blogpage'
-import Blogs from './pages/blogs'
-import Property from './pages/Property'
-import SiteVisit from './pages/Sitevisit'
-import News from './pages/News'
-import NewsArticle from "./pages/NewsArticle";
-import PropertyDetails from "./pages/PropertyDetails";
+const About = lazy(() => import("./pages/About"));
+const BlogPage = lazy(() => import("./pages/Blogpage"));
+const Blogs = lazy(() => import("./pages/blogs"));
+const Property = lazy(() => import("./pages/Property"));
+const SiteVisit = lazy(() => import("./pages/Sitevisit"));
+const News = lazy(() => import("./pages/News"));
+const NewsArticle = lazy(() => import("./pages/NewsArticle"));
+const PropertyDetails = lazy(() => import("./pages/PropertyDetails"));
 
-function App() {
+const Profile = lazy(() => import("./pages/Profile"));
 
-  return <>
-
+export default function App() {
+  return (
+    <Suspense fallback={<LoadingAnimation />}>
       <Routes>
-
-        <Route path='/' element={<Home />} />
-        <Route path='/about' element={<About />} />
+        <Route path="/" element={<Home />} />
+        <Route path="/profile" element={<Profile />} />
+        <Route path="/about" element={<About />} />
         <Route path="/blogpage" element={<BlogPage />} />
         <Route path="/blogs/:area" element={<Blogs />} />
-<Route path="/blog/:id" element={<Blogs />} />
-     <Route path="/property" element ={<Property/>} />
-     <Route path="/connect" element ={<SiteVisit/>} />
-     <Route path="/news" element ={<News/>} />
-     <Route path="/news/:id"
-      element={<NewsArticle />} />
-      <Route path="/property/:id" element={<PropertyDetails />} />
+        <Route path="/blog/:id" element={<Blogs />} />
+        <Route path="/property" element={<Property />} />
+        <Route path="/connect" element={<SiteVisit />} />
+        <Route path="/news" element={<News />} />
+        <Route path="/news/:id" element={<NewsArticle />} />
+        <Route path="/property/:id" element={<PropertyDetails />} />
       </Routes>
-
-  </>
+    </Suspense>
+  );
 }
-export default App

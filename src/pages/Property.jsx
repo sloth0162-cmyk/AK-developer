@@ -2,7 +2,7 @@ import { useEffect, useState, useRef } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { createClient } from "../lib/client";
 import Navbar from "../components/Navbar";
-import NavbarTwo from "../components/NavbarTwo";
+
 import Footer from "../components/Footer";
 import SEO from "../components/SEO";
 
@@ -299,9 +299,9 @@ const Property = () => {
       description="Explore residential plots and real estate properties across Hyderabad with AK Developer. Discover properties based on location, connectivity, growth opportunities, and site visit support."
       url="https://ak-developer.com/property"
     />
-    
+
       <Navbar />
-      <NavbarTwo />
+
 
       <div className="min-h-screen bg-white">
         <main>
@@ -309,7 +309,7 @@ const Property = () => {
           {/* ────────────────────────────────────────────────────────── */}
           {/*  HERO                                                     */}
           {/* ────────────────────────────────────────────────────────── */}
-          <section className="relative isolate overflow-hidden bg-gray-950">
+          <section className="catalogue relative isolate overflow-hidden bg-gray-950">
             {heroImage && (
               <img
                 src={heroImage}
@@ -320,7 +320,7 @@ const Property = () => {
             <div className="absolute inset-0 bg-gradient-to-b from-gray-950/60 via-gray-950/40 to-gray-950/80" />
 
             <div className="relative mx-auto max-w-7xl px-6 sm:px-8 lg:px-12">
-              <div className="flex flex-col justify-center min-h-[520px] sm:min-h-[580px] py-20">
+              <div className="flex flex-col justify-center min-h-[420px] sm:min-h-[490px] py-16">
                 <div className="max-w-3xl">
                   <p className="inline-flex items-center gap-2 text-sm font-semibold tracking-wide text-emerald-400 mb-6">
                     <span className="w-8 h-px bg-emerald-400" />

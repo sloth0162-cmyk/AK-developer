@@ -62,101 +62,10 @@ export default function CookieConsent() {
   }
 
   return (
-    <div style={styles.overlay}>
-      <div style={styles.banner}>
-        <div style={styles.content}>
-          <h3 style={styles.title}>We use analytics</h3>
-
-          <p style={styles.text}>
-            We use Google Analytics to understand how visitors use
-            our website and improve our services. You can accept or
-            decline analytics cookies.
-          </p>
-
-          <div style={styles.buttons}>
-            <button
-              onClick={declineAnalytics}
-              style={styles.decline}
-            >
-              Decline
-            </button>
-
-            <button
-              onClick={acceptAnalytics}
-              style={styles.accept}
-            >
-              Accept
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
+    <aside className="consent" aria-label="Analytics cookies">
+      <p>Allow Google Analytics cookies to help us improve this site?</p>
+      <button onClick={declineAnalytics}>Decline</button>
+      <button onClick={acceptAnalytics}>Accept</button>
+    </aside>
   );
 }
-
-const styles = {
-  overlay: {
-    position: "fixed",
-    left: 0,
-    right: 0,
-    bottom: 0,
-    zIndex: 99999,
-    padding: "16px",
-    pointerEvents: "none",
-  },
-
-  banner: {
-    maxWidth: "900px",
-    margin: "0 auto",
-    background: "#ffffff",
-    border: "1px solid #e5e7eb",
-    borderRadius: "14px",
-    boxShadow: "0 10px 30px rgba(0, 0, 0, 0.15)",
-    pointerEvents: "auto",
-  },
-
-  content: {
-    padding: "20px",
-  },
-
-  title: {
-    margin: "0 0 8px",
-    fontSize: "18px",
-    fontWeight: 700,
-    color: "#111827",
-  },
-
-  text: {
-    margin: "0 0 16px",
-    fontSize: "14px",
-    lineHeight: 1.6,
-    color: "#4b5563",
-  },
-
-  buttons: {
-    display: "flex",
-    justifyContent: "flex-end",
-    gap: "10px",
-  },
-
-  decline: {
-    border: "1px solid #d1d5db",
-    background: "#ffffff",
-    color: "#111827",
-    padding: "10px 18px",
-    borderRadius: "8px",
-    cursor: "pointer",
-    fontSize: "14px",
-  },
-
-  accept: {
-    border: "none",
-    background: "#111827",
-    color: "#ffffff",
-    padding: "10px 18px",
-    borderRadius: "8px",
-    cursor: "pointer",
-    fontSize: "14px",
-    fontWeight: 600,
-  },
-};

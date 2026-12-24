@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { createClient } from "../lib/client";
 import FullBlog from "../components/FullBlog";
 import Navbar from "../components/Navbar";
-import NavbarTwo from "../components/NavbarTwo";
+
 import Footer from "../components/Footer";
 import SEO from "../components/SEO";
 import { Search } from "../components/Search";
@@ -336,7 +336,7 @@ function Blogs() {
       <div className="min-h-screen bg-slate-50">
 
         <Navbar />
-        <NavbarTwo />
+
 
         <main className="mx-auto max-w-[1500px] px-4 py-8 sm:px-6 lg:px-8">
 
@@ -383,7 +383,7 @@ function Blogs() {
           />
 
           <Navbar />
-          <NavbarTwo />
+
 
           <main className="mx-auto max-w-4xl px-4 py-10 sm:px-6">
 
@@ -421,7 +421,7 @@ function Blogs() {
         />
 
         <Navbar />
-        <NavbarTwo />
+
 
         <main className="mx-auto max-w-[1500px] px-4 py-8 sm:px-6 lg:px-8">
 
@@ -483,7 +483,7 @@ function Blogs() {
       />
 
       <Navbar />
-      <NavbarTwo />
+
 
       <main className="mx-auto max-w-[1500px] px-4 py-8 sm:px-6 lg:px-8">
 
@@ -504,7 +504,7 @@ function Blogs() {
             HEADER
         ─────────────────────────────────────────── */}
 
-        <header className="mb-8">
+        <header className="journal mb-8">
 
           <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
 

@@ -7,8 +7,9 @@ import PropertyVideo from "../components/property/PropertyVideo";
 import RelatedPropertyNews from "../components/property/RelatedPropertyNews";
 import RelatedPropertyBlogs from "../components/property/RelatedPropertyBlogs";
 import { createClient } from "../lib/client";
+import LoadingAnimation from "../components/LoadingAnimation";
 import Navbar from "../components/Navbar";
-import NavbarTwo from "../components/NavbarTwo";
+
 import Footer from "../components/Footer";
 import SEO from "../components/SEO";
 
@@ -52,7 +53,7 @@ const PropertyDetails = () => {
     return (
       <div className="min-h-screen bg-white">
         <div className="flex min-h-[70vh] items-center justify-center">
-          <p className="text-gray-500">Loading property...</p>
+          <LoadingAnimation />
         </div>
       </div>
     );
@@ -100,7 +101,7 @@ const PropertyDetails = () => {
       url="https://ak-developer.com/property"
     />
   <Navbar/>
-  <NavbarTwo/>
+
 
     <div className="min-h-screen bg-white">
 

@@ -1,32 +1,9 @@
-import { useEffect, useState } from "react";
+import { House } from "lucide-react";
 
-function LoadingAnimation() {
-  const [isLoading, setIsLoading] = useState(true);
-
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      setIsLoading(false);
-    }, 1000);
-
-    return () => clearTimeout(timer);
-  }, []);
-
-  if (!isLoading) {
-    return null;
-  }
-
-  return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-white">
-      {/* Your real-estate loading animation */}
-      <div className="text-center">
-        <div className="mx-auto h-12 w-12 animate-spin rounded-full border-4 border-gray-300 border-t-blue-600"></div>
-
-        <p className="mt-4 text-gray-600">
-          Finding your perfect property...
-        </p>
-      </div>
-    </div>
-  );
+export default function LoadingAnimation({ label = "Loading" }) {
+  return <div role="status" className="flex min-h-60 flex-col items-center justify-center gap-3 text-sm text-blue-700">
+    <House size={32}/>
+    <span>{label}</span>
+    <progress className="d-progress w-32 motion-reduce:hidden"/>
+  </div>;
 }
-
-export default LoadingAnimation;

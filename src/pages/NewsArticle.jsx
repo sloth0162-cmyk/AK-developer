@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import Footer from "../components/Footer";
 import Navbar from "../components/Navbar";
-import NavbarTwo from "../components/NavbarTwo";
+
 import SEO from "../components/SEO";
 
 function cleanText(text) {
@@ -113,7 +113,7 @@ function NewsArticle() {
     return (
       <div className="min-h-screen bg-gray-50">
         <Navbar />
-        <NavbarTwo />
+
 
         <main className="mx-auto max-w-4xl px-4 py-10 sm:px-6 lg:px-8">
           <div className="animate-pulse space-y-6">
@@ -145,7 +145,7 @@ function NewsArticle() {
         />
 
         <Navbar />
-        <NavbarTwo />
+
 
         <main className="mx-auto max-w-4xl px-4 py-16 sm:px-6 lg:px-8">
           <div className="rounded-2xl border border-gray-200 bg-white p-10 text-center">
@@ -187,7 +187,7 @@ function NewsArticle() {
       />
 
       <Navbar />
-      <NavbarTwo />
+
 
       <main className="mx-auto max-w-4xl px-4 py-10 sm:px-6 lg:px-8">
 

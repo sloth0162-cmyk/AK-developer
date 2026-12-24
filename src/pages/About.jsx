@@ -18,7 +18,7 @@ import {
 
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
-import LoadingAnimation from "../components/LoadingAnimation";
+
 
 import { whatsappLink, callLink } from "../utils/contact";
 import SEO from "../components/SEO";
@@ -58,11 +58,11 @@ function About() {
   description="Learn about AK Developer, our real estate experience in Hyderabad, property expertise, and commitment to helping customers explore residential plots and make informed property decisions."
   url="https://ak-developer.com/about"
 />
-            <LoadingAnimation />
+
 
             <Navbar />
 
-            <section className="relative overflow-hidden bg-white py-20 lg:py-28">
+            <section className="about-intro relative overflow-hidden py-16 lg:py-20">
                 <div className="absolute -top-24 -right-24 h-72 w-72 rounded-full bg-blue-100/50 blur-3xl" />
                 <div className="absolute -bottom-32 -left-24 h-72 w-72 rounded-full bg-indigo-100/40 blur-3xl" />
 

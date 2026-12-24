@@ -3,9 +3,10 @@ import { createClient } from "../lib/client";
 import BlogCard from "../components/BlogCard";
 import FullBlog from "../components/FullBlog";
 import { useParams } from "react-router-dom";
+import LoadingAnimation from "../components/LoadingAnimation";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
-import NavbarTwo from "../components/NavbarTwo";
+
 import SEO from "../components/SEO";
 
 const supabase = createClient();
@@ -88,11 +89,9 @@ function Blogs() {
       <>
         <Navbar />
 
-        <div className="m-5 mb-2 p-5">
-          <NavbarTwo />
-        </div>
 
-        <p>Loading...</p>
+
+        <LoadingAnimation />
 
         <Footer />
       </>
@@ -107,7 +106,7 @@ function Blogs() {
       return (
         <>
           <Navbar />
-          <NavbarTwo />
+
 
           <p>Blog not found.</p>
 
@@ -119,7 +118,7 @@ function Blogs() {
     return (
       <>
         <Navbar />
-        <NavbarTwo />
+
 
         <SEO
           title={blog.title}
@@ -150,7 +149,7 @@ function Blogs() {
   return (
     <>
       <Navbar />
-      <NavbarTwo />
+
 
       {blogs.map((blog) => (
         <BlogCard key={blog.id} blog={blog} />
